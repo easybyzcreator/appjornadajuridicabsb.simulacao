@@ -1,0 +1,23 @@
+{
+  "short_name": "Jornada Jurídica",
+  "name": "Jornada Juridica - app",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/8a7890242a8d8be320ebb181a2cdbdc53086b479/pwa%20-%20jornada%20juridica%20-%20apresentacao.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/easybyzcreator/imagens/8a7890242a8d8be320ebb181a2cdbdc53086b479/pwa%20-%20jornada%20juridica%20-%20apresentacao.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FCFBF9",
+  "theme_color": "#0B2545",
+  "display": "standalone",
+  "orientation": "portrait"
+}
